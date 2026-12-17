@@ -1,5 +1,6 @@
 import TracecheckArt from '../components/TracecheckArt';
 import PrepareMeArt from '../components/PrepareMeArt';
+import { useState } from 'react';
 
 type Tag = 'oss' | 'live' | 'pub';
 
@@ -136,6 +137,8 @@ const tagClass: Record<Tag, string> = {
   pub: 'ed-tag-pub',
 };
 
+const projectGuides: Record<string,string> = { '01':'I inspect agent traces, score tool use and surface failure patterns: the quality-control layer for multi-step AI.','02':'I explore persistent memory as a graph, linking experiences into context that can support reflection over time.','03':'I connect feedback sources, classify themes and urgency, then turn noisy signals into product-team insight.','04':'I aggregate distributed hiring signals and surface opportunities that are easy to miss.','05':'I coordinate resume analysis, role matching, interview practice and feedback as a connected agent workflow.','06':'This published work explores machine-learning approaches in healthcare and blockchain-enabled systems.' };
+
 function PlaceholderArt({ kind }: { kind: 'tracecheck' | 'preparme' | 'book' }) {
   if (kind === 'tracecheck') return <TracecheckArt />;
   if (kind === 'preparme') return <PrepareMeArt />;
@@ -153,6 +156,7 @@ function PlaceholderArt({ kind }: { kind: 'tracecheck' | 'preparme' | 'book' }) 
 }
 
 export default function Projects() {
+  const [guide,setGuide] = useState<string | null>(null);
   return (
     <section id="projects" className="ed-section">
       <div className="ed-shell">
@@ -216,7 +220,7 @@ export default function Projects() {
         </div>
         <div className="ed-projects-grid">
           {projects.map((p) => (
-            <article key={p.num} className="ed-proj ed-proj-half">
+            <article key={p.num} className={"ed-proj ed-proj-half project-orbit " + (guide === p.num ? "guide-open" : "")} onMouseEnter={() => setGuide(p.num)} onMouseLeave={() => setGuide(null)} onFocus={() => setGuide(p.num)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setGuide(null); }}>
               <div className="ed-proj-media" style={{ background: p.imageBg }}>
                 {p.image ? (
                   <img
@@ -228,7 +232,7 @@ export default function Projects() {
                 ) : p.art ? <PlaceholderArt kind={p.art} /> : null}
               </div>
               <div className="ed-proj-body">
-                <div className="ed-proj-top">
+                <div className="project-guide" aria-live="polite"><span className="guide-bot">✳</span><span className="guide-copy"><strong>AI field guide</strong>{projectGuides[p.num]}</span></div><div className="ed-proj-top">
                   <span className="ed-proj-num">№ {p.num}</span>
                   <span className={`ed-proj-tag ${tagClass[p.tag]}`}>{p.status}</span>
                 </div>
