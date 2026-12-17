@@ -72,8 +72,8 @@ export default function Experience() {
       <div className="ed-shell">
         <div className="ed-section-head">
           <div className="ed-section-chapterbar">
-            <span className="ed-kicker">Chapter · 02</span>
-            <div className="ed-chapter-no">II<sup>.</sup></div>
+            <span className="ed-kicker">Chapter · 03</span>
+            <div className="ed-chapter-no">III<sup>.</sup></div>
           </div>
           <div className="ed-section-head-right">
             <h2 className="ed-h2">

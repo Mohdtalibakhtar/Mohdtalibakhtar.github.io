@@ -137,8 +137,8 @@ export default function Projects() {
       <div className="ed-shell">
         <div className="ed-section-head">
           <div className="ed-section-chapterbar">
-            <span className="ed-kicker">Chapter · 03</span>
-            <div className="ed-chapter-no">III<sup>.</sup></div>
+            <span className="ed-kicker">Chapter · 04</span>
+            <div className="ed-chapter-no">IV<sup>.</sup></div>
           </div>
           <div className="ed-section-head-right">
             <h2 className="ed-h2">

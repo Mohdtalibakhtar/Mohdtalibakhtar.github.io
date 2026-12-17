@@ -8,9 +8,10 @@ export default function NavBar() {
           </a>
           <span className="ed-nav-issue">ISSUE N°01 · DEC 2026</span>
         </div>
-        <nav className="ed-nav-links">
-          <a href="#work" className="ed-nav-link">Work</a>
+        <nav className="ed-nav-links" aria-label="Main navigation">
           <a href="#about" className="ed-nav-link">About</a>
+          <a href="#case-studies" className="ed-nav-link">Case studies</a>
+          <a href="#work" className="ed-nav-link">Experience</a>
           <a href="#projects" className="ed-nav-link">Projects</a>
           <a href="#stack" className="ed-nav-link">Stack</a>
           <a href="#contact" className="ed-nav-link">Contact</a>

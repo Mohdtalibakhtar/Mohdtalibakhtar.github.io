@@ -7,7 +7,7 @@ export default function Contact() {
             <span className="ed-contact-glow" />
             <span className="ed-contact-dot" />
             <div className="ed-contact-inner">
-              <span className="ed-kicker ed-kicker-accent">Chapter · 05 — Say hello</span>
+              <span className="ed-kicker ed-kicker-accent">Chapter · 06 — Say hello</span>
               <h2 className="ed-contact-head">
                 Got an AI problem that feels <em>unsolvable</em>?
               </h2>

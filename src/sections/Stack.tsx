@@ -33,8 +33,8 @@ export default function StackSection() {
       <div className="ed-shell">
         <div className="ed-section-head">
           <div className="ed-section-chapterbar" style={{ borderTopColor: 'var(--paper)' }}>
-            <span className="ed-kicker ed-kicker-accent">Chapter · 04</span>
-            <div className="ed-chapter-no">IV<sup>.</sup></div>
+            <span className="ed-kicker ed-kicker-accent">Chapter · 05</span>
+            <div className="ed-chapter-no">V<sup>.</sup></div>
           </div>
           <div className="ed-section-head-right">
             <h2 className="ed-h2">
