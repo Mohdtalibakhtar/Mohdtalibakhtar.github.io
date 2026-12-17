@@ -4,13 +4,7 @@ export default function Hero() {
   return (
     <section id="top" className="ed-hero">
       <div className="ed-shell">
-        <div className="ed-dateline">
-          <span>The Portfolio of Mohd Talib Akhtar</span>
-          <span>Dubai · UAE · مُهد طالب أخطر</span>
-          <span>Vol. 01</span>
-        </div>
-
-        <div className="ed-hero-grid" style={{ marginTop: 40 }}>
+        <div className="ed-hero-grid">
           <div className="ed-hero-left">
             <span className="ed-kicker ed-kicker-accent">Senior AI Engineer · Open to work</span>
 
@@ -37,7 +31,15 @@ export default function Hero() {
               <a href="#projects" className="ed-btn ed-btn-primary">
                 See the work <span aria-hidden>→</span>
               </a>
-              <a href="mailto:mohdtalibakhtar147@gmail.com" className="ed-btn ed-btn-secondary">
+              <a
+                href="./Mohd-Talib-Akhtar-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ed-btn ed-btn-secondary"
+              >
+                Resume <span aria-hidden>↓</span>
+              </a>
+              <a href="mailto:mohdtalibakhtar147@gmail.com" className="ed-btn ed-btn-ghost">
                 Say hello
               </a>
               <a

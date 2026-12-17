@@ -27,14 +27,14 @@ export default function HeroArt() {
       <rect width="520" height="540" fill="url(#dots)" />
       <circle cx="260" cy="270" r="220" fill="url(#glow)" />
 
-      {/* Outer ring node labels */}
+      {/* Outer ring node labels — placed outside the node, away from the caption band */}
       <g fontFamily="'JetBrains Mono', monospace" fontSize="9" fill="#0f0d0a" letterSpacing="1">
-        <text x="260" y="40" textAnchor="middle">AGENT · RESEARCH</text>
+        <text x="260" y="40"  textAnchor="middle">AGENT · RESEARCH</text>
         <text x="482" y="196" textAnchor="middle">AGENT · TUTOR</text>
         <text x="460" y="408" textAnchor="middle">AGENT · EVAL</text>
-        <text x="260" y="518" textAnchor="middle">AGENT · VOICE</text>
-        <text x="60" y="408" textAnchor="middle">TOOL · NEO4J</text>
-        <text x="38" y="196" textAnchor="middle">TOOL · MCP</text>
+        <text x="260" y="462" textAnchor="middle">AGENT · VOICE</text>
+        <text x="60"  y="408" textAnchor="middle">TOOL · NEO4J</text>
+        <text x="38"  y="196" textAnchor="middle">TOOL · MCP</text>
       </g>
 
       {/* Edges */}
@@ -112,8 +112,8 @@ export default function HeroArt() {
 
       {/* Little badge counters near edges */}
       <g fontFamily="'JetBrains Mono', monospace" fontSize="8" fill="#0f0d0a">
-        <text x="480" y="30" textAnchor="end" letterSpacing="2">FIG · 01</text>
-        <text x="40" y="520" letterSpacing="2">N = 6 AGENTS · 240 EVENTS/DAY</text>
+        <text x="480" y="30"  textAnchor="end" letterSpacing="2">FIG · 01</text>
+        <text x="40"  y="30"  letterSpacing="2">N = 6 AGENTS · 240 EVENTS/DAY</text>
       </g>
     </svg>
   );

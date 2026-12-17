@@ -359,6 +359,17 @@ html {
 }
 .ed-exp-case-link:hover { color: var(--ink); border-bottom-color: var(--ink); }
 
+/* ---------- Nav resume pill ---------- */
+.ed-nav-cv {
+  border: 1px solid var(--rule);
+  border-radius: 100px;
+  padding: 4px 12px;
+  color: var(--ink);
+  background: transparent;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.ed-nav-cv:hover { background: var(--accent-ed); color: #fff; border-color: var(--accent-ed); }
+
 /* ---------- Skip link (a11y) ---------- */
 .ed-skip-link {
   position: absolute;
