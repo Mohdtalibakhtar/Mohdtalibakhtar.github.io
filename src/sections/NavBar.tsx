@@ -1,0 +1,21 @@
+export default function NavBar() {
+  return (
+    <header className="ed-nav">
+      <div className="ed-nav-inner">
+        <div className="ed-nav-left">
+          <a href="#top" className="ed-nav-mast">
+            Talib<em>.</em>
+          </a>
+          <span className="ed-nav-issue">ISSUE N°01 · DEC 2026</span>
+        </div>
+        <nav className="ed-nav-links">
+          <a href="#work" className="ed-nav-link">Work</a>
+          <a href="#about" className="ed-nav-link">About</a>
+          <a href="#projects" className="ed-nav-link">Projects</a>
+          <a href="#stack" className="ed-nav-link">Stack</a>
+          <a href="#contact" className="ed-nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+  );
+}

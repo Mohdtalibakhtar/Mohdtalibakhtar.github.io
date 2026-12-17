@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Local backups of the previous static site
+legacy/
+
+# Vite dev / build caches (we commit docs/ for GH Pages)
+.vite/
+dist/
+
+# Local Claude Code scratch
+.claude/
