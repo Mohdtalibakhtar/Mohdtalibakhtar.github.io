@@ -7,7 +7,6 @@ type Role = {
   summary: string;
   stack: string[];
   bullets: Bullet[];
-  caseHref?: string;
 };
 
 const roles: Role[] = [
@@ -16,24 +15,29 @@ const roles: Role[] = [
     role: 'Senior AI Engineer',
     company: 'Bahri & Mazroei (BMTC) · Group AI',
     summary:
-      'Leading applied AI across the group — a shared agentic platform rolling out to business divisions (Trading, Technical Services, Special Services) and group functions (Legal, Finance, HR).',
+      'Building agentic tools across the Bahri & Mazroei group for business divisions (Trading, Technical Services, Special Services) and group functions (Legal, Finance, HR).',
     stack: ['Python', 'FastAPI', 'React', 'Azure', 'MCP', 'RAG'],
     bullets: [
-      { strong: 'Own the full cycle', rest: ' for each workstream — scoping with division leads, designing the agent architecture, shipping to production on Azure with evals wired in from day one.' },
+      { strong: 'Own the full cycle', rest: ' for each tool: scoping workflows with division leads, designing the agent architecture, shipping to production on Azure.' },
+      { strong: 'Build agent systems in Python', rest: ' with React interfaces so non technical teams use AI directly in their daily work.' },
+      'Rolling out agentic workflows that plug into existing business systems, with evals and observability wired in from day one.',
     ],
-    caseHref: '#case-studies',
   },
   {
     date: 'Feb 2025 — Oct 2026 · London, UK (Remote)',
     role: 'Applied AI Engineer · Founding Eng.',
     company: 'Zavmo · Multi Agent Backend',
     summary:
-      'Founding engineer on the Python multi-agent backend serving 2,500+ learners across university deployments.',
+      'Founding engineer on the multi agent backend. Architected and deployed a production system in Python serving 2,500+ learners across university deployments.',
     stack: ['FastAPI', 'Django', 'Pydantic AI', 'MCP', 'Neo4j', 'Postgres', 'DynamoDB', 'OpenTelemetry', 'Logfire'],
     bullets: [
-      { strong: 'Architected the multi-agent backend', rest: ' — specialist agents for tutoring, assessment and evaluation, orchestrated through a custom MCP server and grounded in a 20k-entity Neo4j knowledge graph, with real-time voice, xAPI event capture and automated agent evals in CI.' },
+      { strong: 'Architected a multi agent backend', rest: ' in Python (FastAPI, Django) with specialised agents for tutoring, assessment, and evaluation, exposed through versioned REST APIs.' },
+      { strong: 'Engineered an MCP server', rest: ' as the orchestration layer between AI agents, Django services, a Postgres user data layer, DynamoDB chat session storage, and external APIs.' },
+      { strong: 'Built enterprise RAG pipelines', rest: ' on a Neo4j knowledge graph with 20,000+ connected curriculum, OFQUAL, NOS, and job role entities, with Pydantic AI and Pydantic schemas validating every LLM response.' },
+      { strong: 'Shipped a real time streaming voice pipeline', rest: ' connecting speech to text, LLM inference, and text to speech at sub second latency, deployed to active users.' },
+      { strong: 'Implemented an automated xAPI event pipeline', rest: ' capturing 240+ learning events to drive analytics, adaptive recommendations, and progress tracking.' },
+      { strong: 'Set up CI/CD with automated agent evaluations', rest: ' on every deploy, and observability through Logfire and OpenTelemetry tracing agent behaviour, latency, token usage, and failure modes.' },
     ],
-    caseHref: '#case-studies',
   },
   {
     date: 'Feb 2024 — Dec 2024 · Manchester, UK',
@@ -109,11 +113,6 @@ export default function Experience() {
                     </li>
                   ))}
                 </ul>
-                {r.caseHref && (
-                  <a href={r.caseHref} className="ed-inline-link ed-exp-case-link">
-                    Full write-up in Case studies ↑
-                  </a>
-                )}
               </div>
             </article>
           ))}

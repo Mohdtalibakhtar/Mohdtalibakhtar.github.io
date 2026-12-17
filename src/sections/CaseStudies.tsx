@@ -1,8 +1,11 @@
+type Stat = { big: string; small?: string; label: string };
+
 type CaseStudy = {
   id: string;
   number: string;
   title: string;
   role: string;
+  stats: Stat[];
   context: string;
   challenge: string;
   approach: Array<[string, string]>;
@@ -17,39 +20,49 @@ const cases: CaseStudy[] = [
     number: 'Case 01 / Group-wide AI platform',
     title: 'A 3-day workflow, now 2 hours — across the group.',
     role: 'Senior AI Engineer · Bahri & Mazroei (BMTC) · 2026 — present',
+    stats: [
+      { big: '3d', label: 'Before — per task' },
+      { big: '2h', label: 'After — per reviewed task' },
+      { big: '6+', label: 'Divisions &\nfunctions in rollout' },
+    ],
     context:
-      'I lead the group’s applied AI function: a shared agentic platform rolling out across Trading, Technical Services, Special Services and group functions (Legal, Finance, HR). The goal is a reusable architecture that compresses judgement-heavy workflows from days to hours.',
+      'I lead the group’s applied AI function: a shared agentic platform rolling out across Trading, Technical Services, Special Services and group functions (Legal, Finance, HR).',
     challenge:
-      'Each division brings different formats and terminology — drawings in Technical Services, contracts in Legal, invoices in Finance. A single workflow is interesting; a platform that handles all of them without being rebuilt each time is the real engineering problem, with auditability and human review non-negotiable.',
+      'Each division brings different formats and terminology. The real engineering problem is a reusable architecture that handles all of them without being rebuilt each time, with auditability and human review non-negotiable.',
     approach: [
-      ['01 / Scope', 'Embed with division leads to map the actual bottleneck workflow — not the hypothetical one — and agree on the output format a human will sign off.'],
-      ['02 / Ground', 'Give each division its own domain context (catalogues, templates, drawing legends, policies) while keeping the orchestration, retrieval and evaluation layers shared.'],
-      ['03 / Orchestrate', 'Compose retrieval, extraction, classification and tool-use through an MCP-based agent architecture, with explicit hand-off points so reviewers always see what the model decided and why.'],
-      ['04 / Ship', 'Deploy on Azure with evals and OpenTelemetry tracing wired in from day one, so each new division inherits observability instead of re-earning trust.'],
+      ['01 / Scope',       'Embed with division leads to map the real bottleneck, not the hypothetical one.'],
+      ['02 / Ground',      'Give each division its own domain context while sharing the orchestration core.'],
+      ['03 / Orchestrate', 'MCP-based agents compose retrieval, extraction and tool-use, handing off to humans for review.'],
+      ['04 / Ship',        'Ship on Azure with evals and OpenTelemetry tracing wired in from day one.'],
     ],
     outcome:
-      'The first productised workstream — lighting estimation and quantity takeoff for Technical Services — turned a 3-day estimator task into roughly 2 hours of reviewed work. The same platform is now being extended across Trading, Special Services, Legal, Finance and HR, with new divisions onboarded by swapping domain context rather than rewriting the system.',
-    stack: ['Python', 'FastAPI', 'Azure', 'React', 'MCP', 'RAG', 'Document understanding', 'OpenTelemetry'],
-    note: 'Rolling out across divisions',
+      'First productised workstream (lighting estimation for Technical Services) compressed from 3 days to 2 hours. New divisions now onboard by swapping domain context, not rewriting the system.',
+    stack: ['Python', 'FastAPI', 'Azure', 'React', 'MCP', 'RAG', 'OpenTelemetry'],
+    note: 'Rolling out',
   },
   {
     id: 'zavmo',
     number: 'Case 02 / Multi-agent learning',
-    title: 'A multi-agent learning platform built for real learners.',
+    title: 'A multi-agent learning platform for real learners.',
     role: 'Founding Applied AI Engineer · Zavmo · 2025 — 2026',
+    stats: [
+      { big: '2,500+', label: 'Learners served\nin production' },
+      { big: '20k+',   label: 'Entities in the\nNeo4j knowledge graph' },
+      { big: '240+',   label: 'xAPI events\ncaptured per day' },
+    ],
     context:
       'I architected the Python backend behind a 4D learning platform — Discover, Discuss, Deliver, Demonstrate — serving university partners and corporate L&D teams.',
     challenge:
-      'Learning workflows need more than a single prompt: different specialist behaviours per stage, shared learner context, curriculum-grounded retrieval, reliable integrations, and observability on whether the multi-step workflows are actually working.',
+      'Learning workflows need more than a single prompt: different specialist behaviours per stage, shared learner context, curriculum-grounded retrieval, and observability on whether the multi-step workflows actually work.',
     approach: [
-      ['01 / Orchestrate', 'Designed specialist agents for tutoring, assessment and evaluation, coordinated through backend services and a custom MCP server.'],
-      ['02 / Ground', 'Built RAG pipelines over a Neo4j knowledge graph connecting curriculum, OFQUAL qualifications, NOS standards and job-role entities.'],
-      ['03 / Stream', 'Connected speech-to-text, LLM inference and text-to-speech into a sub-second real-time voice experience.'],
-      ['04 / Measure', 'Added xAPI learning-event capture, automated agent evaluations in CI and tracing with Logfire and OpenTelemetry.'],
+      ['01 / Orchestrate', 'Specialist agents for tutoring, assessment and evaluation, coordinated through a custom MCP server.'],
+      ['02 / Ground',      'RAG on a Neo4j graph connecting curriculum, OFQUAL qualifications, NOS standards and job-roles.'],
+      ['03 / Stream',      'Sub-second real-time voice pipeline: speech-to-text, LLM inference, text-to-speech.'],
+      ['04 / Measure',     'xAPI event capture, automated agent evals in CI, tracing with Logfire and OpenTelemetry.'],
     ],
     outcome:
-      'A production backend serving 2,500+ learners, with a knowledge graph of 20,000+ connected entities and an event pipeline capturing 240+ learning events per day.',
-    stack: ['Python', 'FastAPI', 'Django', 'Pydantic AI', 'MCP', 'Neo4j', 'Postgres', 'DynamoDB', 'OpenTelemetry', 'Logfire'],
+      'Production backend serving 2,500+ learners across university deployments, with a 20k-entity knowledge graph and a 240/day event pipeline.',
+    stack: ['Python', 'FastAPI', 'Django', 'Pydantic AI', 'MCP', 'Neo4j', 'Postgres', 'OpenTelemetry'],
     note: 'Production system',
   },
 ];
@@ -68,7 +81,7 @@ export default function CaseStudies() {
               Two systems, <em>problem to production</em>.
             </h2>
             <p className="ed-lede" style={{ maxWidth: 680 }}>
-              Deep dives on the two roles where I owned the AI engineering end to end. The rest of the CV supports these.
+              Deep dives on the two roles where I owned the AI engineering end to end.
             </p>
           </div>
         </div>
@@ -80,8 +93,21 @@ export default function CaseStudies() {
                 <span className="ed-case-number">{c.number}</span>
                 {c.note && <span className="ed-case-note">{c.note}</span>}
               </header>
-              <h3 className="ed-case-title">{c.title}</h3>
-              <div className="ed-case-role">{c.role}</div>
+
+              <div className="ed-case-title-row">
+                <h3 className="ed-case-title">{c.title}</h3>
+                <div className="ed-case-role">{c.role}</div>
+              </div>
+
+              {/* Big stat callouts */}
+              <div className="ed-case-stats" aria-label="Key metrics">
+                {c.stats.map((s, i) => (
+                  <div key={i} className="ed-case-stat">
+                    <div className="ed-case-stat-big">{s.big}</div>
+                    <div className="ed-case-stat-label" style={{ whiteSpace: 'pre-line' }}>{s.label}</div>
+                  </div>
+                ))}
+              </div>
 
               <div className="ed-case-body">
                 <div>
