@@ -18,9 +18,9 @@ const cases: CaseStudy[] = [
     title: 'A 3-day workflow, now 2 hours — across the group.',
     role: 'Senior AI Engineer · Bahri & Mazroei (BMTC) · 2026 — present',
     context:
-      'At Bahri & Mazroei I lead the group’s applied AI function, building a shared agentic platform that is being rolled out across business divisions (Trading, Technical Services, Special Services) and group functions (Legal, Finance, HR). Rather than one team’s chatbot, the goal is a reusable architecture that compresses specialist, judgement-heavy workflows from days to hours.',
+      'I lead the group’s applied AI function: a shared agentic platform rolling out across Trading, Technical Services, Special Services and group functions (Legal, Finance, HR). The goal is a reusable architecture that compresses judgement-heavy workflows from days to hours.',
     challenge:
-      'Each division brings different document formats, product catalogues, terminology and approval processes — drawings and spec sheets in Technical Services, contracts and policies in Legal, invoices and ledgers in Finance. A single workflow is interesting; a platform that handles all of them, without being rebuilt each time, is the real engineering problem. Ambiguous classification, human review and auditability are non-negotiable.',
+      'Each division brings different formats and terminology — drawings in Technical Services, contracts in Legal, invoices in Finance. A single workflow is interesting; a platform that handles all of them without being rebuilt each time is the real engineering problem, with auditability and human review non-negotiable.',
     approach: [
       ['01 / Scope', 'Embed with division leads to map the actual bottleneck workflow — not the hypothetical one — and agree on the output format a human will sign off.'],
       ['02 / Ground', 'Give each division its own domain context (catalogues, templates, drawing legends, policies) while keeping the orchestration, retrieval and evaluation layers shared.'],
@@ -38,9 +38,9 @@ const cases: CaseStudy[] = [
     title: 'A multi-agent learning platform built for real learners.',
     role: 'Founding Applied AI Engineer · Zavmo · 2025 — 2026',
     context:
-      'At Zavmo I architected and built the Python backend behind a 4D learning platform supporting Discover, Discuss, Deliver and Demonstrate experiences for university partners and corporate L&D teams.',
+      'I architected the Python backend behind a 4D learning platform — Discover, Discuss, Deliver, Demonstrate — serving university partners and corporate L&D teams.',
     challenge:
-      'Learning workflows need more than a single prompt. Different stages need different specialist behaviours, shared learner context, curriculum-grounded retrieval, reliable service integrations and a way to observe whether multi-step agent workflows are actually performing as intended.',
+      'Learning workflows need more than a single prompt: different specialist behaviours per stage, shared learner context, curriculum-grounded retrieval, reliable integrations, and observability on whether the multi-step workflows are actually working.',
     approach: [
       ['01 / Orchestrate', 'Designed specialist agents for tutoring, assessment and evaluation, coordinated through backend services and a custom MCP server.'],
       ['02 / Ground', 'Built RAG pipelines over a Neo4j knowledge graph connecting curriculum, OFQUAL qualifications, NOS standards and job-role entities.'],

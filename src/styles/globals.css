@@ -335,6 +335,30 @@ html {
   .ed-case-approach::after { display: none; }
 }
 
+/* ---------- Inline links (editorial underline) ---------- */
+.ed-inline-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-ed);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s ease;
+}
+.ed-inline-link:hover { text-decoration-color: var(--ink); }
+
+.ed-exp-case-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-mono-ed);
+  font-size: 0.74rem;
+  letter-spacing: 0.4px;
+  color: var(--accent-ed);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-ed);
+  padding-bottom: 1px;
+}
+.ed-exp-case-link:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
 /* ---------- Skip link (a11y) ---------- */
 .ed-skip-link {
   position: absolute;

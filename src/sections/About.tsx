@@ -47,22 +47,14 @@ export default function About() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <p className="ed-body ed-dropcap">
               I am a <strong>senior AI engineer</strong> with four years of experience, the last
-              two shipping LLM applications and multi agent systems to production. I live in the
-              layer where most AI projects stall: FastAPI services, MCP servers, RAG on knowledge
-              graphs, Pydantic validated workflows, and evaluations that catch regressions before
-              users do.
+              two shipping LLM applications and multi agent systems to production — the layer
+              where most AI projects stall. Full write-ups of the two roles that mattered most
+              are in <a href="#case-studies" className="ed-inline-link">Case studies</a>.
             </p>
             <p className="ed-body">
-              I was the <strong>founding engineer</strong> on the multi agent backend at Zavmo,
-              where I built a production system orchestrating AI agents, internal services and
-              external APIs through a custom MCP server. Now I am building agentic tools across
-              the <strong>Bahri &amp; Mazroei</strong> group in Dubai, serving trading, legal,
-              finance and HR teams.
-            </p>
-            <p className="ed-body">
-              I care about the practical side of this wave — not demos, not hype. The tooling,
-              evals and plumbing that let a non technical team use an agent every day without it
-              quietly breaking on them. That is where the interesting engineering lives.
+              I care about the practical side of this wave — the tooling, evals and plumbing that
+              let a non technical team use an agent every day without it quietly breaking on them.
+              That is where the interesting engineering lives.
             </p>
             <p className="ed-body" style={{ borderTop: '1px dashed rgba(15,13,10,0.2)', paddingTop: 16 }}>
               <em>Outside work:</em> chess, open source, long walks, and currently drafting

@@ -29,7 +29,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Personal project · 2026',
     desc:
-      'An AI reflection companion, not a chatbot. Mirror listens, remembers and gently shows you the patterns in your own life — a painted "Life Tree" where every branch (Identity, Values, Goals, Relationships, Joys, Challenges, Strengths, Rhythms, Roots) grows as you share more. Memory extraction, pattern detection, and a philosophy engine that offers Stoic, Buddhist or modern-psychology lenses — never advice.',
+      'A reflection companion built around a painted Life Tree — memory extraction and pattern detection, never advice.',
     stack: ['React Native', 'Expo', 'TypeScript', 'LLMs', 'Memory Graph', 'Pydantic AI'],
     linkLabel: 'Case study coming soon',
     image: '/projects/mirror-tree.png',
@@ -44,7 +44,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Apr 2026 — Present',
     desc:
-      'Python library for scoring multi step agent traces in CI. Tool accuracy, step efficiency, failure modes, context drift, and output quality scored deterministically. Pydantic AI and LangGraph adapters plus OpenTelemetry ingest, with an optional LLM-as-Judge layer that skips already failing traces to save tokens.',
+      'Python library for scoring multi-step agent traces in CI — deterministic evaluators plus an optional LLM-as-Judge layer, with Pydantic AI, LangGraph and OpenTelemetry adapters.',
     stack: ['Python', 'Pydantic AI', 'LangGraph', 'OpenTelemetry', 'LLM as Judge'],
     href: 'https://github.com/Mohdtalibakhtar/tracecheck',
     linkLabel: 'GitHub & PyPI',
@@ -58,7 +58,7 @@ const projects: Project[] = [
     tag: 'live',
     date: 'Apr 2026 · Live',
     desc:
-      'Product feedback intelligence. Aggregates feedback from six sources into one dashboard, with LLM sentiment analysis classifying each item by theme, tone, and urgency. Ships weekly digests and action plans for product teams.',
+      'Product feedback intelligence: six sources funnelled into one dashboard with LLM-classified themes, tone and urgency, shipped as weekly digests.',
     stack: ['Python', 'LLMs', 'TypeScript'],
     href: 'https://feedpulse-three.vercel.app/login',
     linkLabel: 'Open the app',
@@ -71,7 +71,7 @@ const projects: Project[] = [
     tag: 'live',
     date: 'Live',
     desc:
-      'Hidden-jobs platform surfacing roles never posted publicly. Scrapes founder posts, startup hiring pages, and niche boards, then uses multi agent classification to match them to candidate profiles.',
+      'A hidden-jobs engine: scrapes founder posts, startup pages and niche boards, then matches surfaced roles to candidate profiles with multi-agent classification.',
     stack: ['Python', 'Scrapers', 'Multi Agent', 'Next.js'],
     href: 'https://feedhire.me',
     linkLabel: 'Open the site',
@@ -84,7 +84,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Sep 2025 — Mar 2026',
     desc:
-      'Multi agent platform coordinating resume analysis, interview simulation, and adaptive feedback. A router agent plus five specialists (resume analysis, job match, interview sim, feedback, plan) collaborate around a candidate profile, grounded in job data with vector retrieval and evaluation loops.',
+      'A router agent plus five specialists (resume, job match, interview, feedback, plan) around a candidate profile — grounded in job data with vector retrieval and evaluation loops.',
     stack: ['Python', 'LLMs', 'RAG', 'Multi Agent', 'Vector DBs'],
     href: 'https://github.com/Mohdtalibakhtar/PrepareMe',
     linkLabel: 'View on GitHub',
@@ -97,7 +97,7 @@ const projects: Project[] = [
     tag: 'pub',
     date: 'CRC Press / Taylor & Francis, 2023',
     desc:
-      'Peer reviewed book chapter: "An Approach Towards Healthcare in Blockchain" in Artificial Intelligence and Blockchain in Cyber Physical Systems. Compares Logistic Regression, SVM, KNN, Random Forest and XGBoost on heart attack prediction.',
+      'Peer-reviewed book chapter comparing Logistic Regression, SVM, KNN, Random Forest and XGBoost on heart-attack prediction.',
     stack: ['Research', 'ML', 'Healthcare'],
     href: 'https://www.taylorfrancis.com/chapters/edit/10.1201/9781003190301-7',
     linkLabel: 'Read on Taylor & Francis',
