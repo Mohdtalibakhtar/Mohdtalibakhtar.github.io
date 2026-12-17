@@ -29,7 +29,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Personal project · 2026',
     desc:
-      'A reflection companion built around a painted Life Tree — memory extraction and pattern detection, never advice.',
+      'Life events in. Patterns surfaced on a painted life tree, never advice.',
     stack: ['React Native', 'Expo', 'TypeScript', 'LLMs', 'Memory Graph', 'Pydantic AI'],
     linkLabel: 'Case study coming soon',
     image: '/projects/mirror-tree.png',
@@ -44,7 +44,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Apr 2026 — Present',
     desc:
-      'Python library for scoring multi-step agent traces in CI — deterministic evaluators plus an optional LLM-as-Judge layer, with Pydantic AI, LangGraph and OpenTelemetry adapters.',
+      'Agent traces in. Pass/fail scores out, straight in CI. Deterministic checks plus an optional LLM judge.',
     stack: ['Python', 'Pydantic AI', 'LangGraph', 'OpenTelemetry', 'LLM as Judge'],
     href: 'https://github.com/Mohdtalibakhtar/tracecheck',
     linkLabel: 'GitHub & PyPI',
@@ -58,7 +58,7 @@ const projects: Project[] = [
     tag: 'live',
     date: 'Apr 2026 · Live',
     desc:
-      'Product feedback intelligence: six sources funnelled into one dashboard with LLM-classified themes, tone and urgency, shipped as weekly digests.',
+      'Six feedback channels in. One themed weekly digest out, tone and urgency labelled.',
     stack: ['Python', 'LLMs', 'TypeScript'],
     href: 'https://feedpulse-three.vercel.app/login',
     linkLabel: 'Open the app',
@@ -71,7 +71,7 @@ const projects: Project[] = [
     tag: 'live',
     date: 'Live',
     desc:
-      'A hidden-jobs engine: scrapes founder posts, startup pages and niche boards, then matches surfaced roles to candidate profiles with multi-agent classification.',
+      'Founder posts and niche boards in. Hidden roles matched to your profile, out.',
     stack: ['Python', 'Scrapers', 'Multi Agent', 'Next.js'],
     href: 'https://feedhire.me',
     linkLabel: 'Open the site',
@@ -84,7 +84,7 @@ const projects: Project[] = [
     tag: 'oss',
     date: 'Sep 2025 — Mar 2026',
     desc:
-      'A router agent plus five specialists (resume, job match, interview, feedback, plan) around a candidate profile — grounded in job data with vector retrieval and evaluation loops.',
+      'A job in, a tailored plan out. Routed through five specialist agents: resume, match, interview, feedback, plan.',
     stack: ['Python', 'LLMs', 'RAG', 'Multi Agent', 'Vector DBs'],
     href: 'https://github.com/Mohdtalibakhtar/PrepareMe',
     linkLabel: 'View on GitHub',
@@ -97,7 +97,7 @@ const projects: Project[] = [
     tag: 'pub',
     date: 'CRC Press / Taylor & Francis, 2023',
     desc:
-      'Peer-reviewed book chapter comparing Logistic Regression, SVM, KNN, Random Forest and XGBoost on heart-attack prediction.',
+      'Five ML models benchmarked on heart-attack prediction. Peer-reviewed, CRC Press 2023.',
     stack: ['Research', 'ML', 'Healthcare'],
     href: 'https://www.taylorfrancis.com/chapters/edit/10.1201/9781003190301-7',
     linkLabel: 'Read on Taylor & Francis',

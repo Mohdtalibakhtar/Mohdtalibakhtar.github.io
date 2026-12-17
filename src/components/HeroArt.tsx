@@ -13,33 +13,33 @@ type ModeDef = {
 
 const MODES: ModeDef[] = [
   {
-    id: 'mcp',
-    label: 'MCP',
-    fig: 'Fig. 01',
-    topLeft: 'N = 6 AGENTS · 240 EVENTS/DAY',
-    topRight: 'FIG · 01',
-    footer: 'Agent · MCP · Orchestration topology',
-  },
-  {
     id: 'rag',
     label: 'RAG',
-    fig: 'Fig. 02',
+    fig: 'Fig. 01',
     topLeft: 'N = 20,047 NODES · 68,213 EDGES',
-    topRight: 'FIG · 02',
+    topRight: 'FIG · 01',
     footer: 'Knowledge graph · Neo4j · Retrieval traversal',
   },
   {
     id: 'evals',
     label: 'EVALS',
-    fig: 'Fig. 03',
+    fig: 'Fig. 02',
     topLeft: 'TRACE · 5 STEPS · 847 MS',
-    topRight: 'FIG · 03',
+    topRight: 'FIG · 02',
     footer: 'Trace evaluation · LLM judge · Pass/fail',
+  },
+  {
+    id: 'mcp',
+    label: 'MCP',
+    fig: 'Fig. 03',
+    topLeft: 'N = 6 AGENTS · 240 EVENTS/DAY',
+    topRight: 'FIG · 03',
+    footer: 'Agent · MCP · Orchestration topology',
   },
 ];
 
 export default function HeroArt() {
-  const [mode, setMode] = useState<Mode>('mcp');
+  const [mode, setMode] = useState<Mode>('rag');
   const active = MODES.find((m) => m.id === mode)!;
 
   return (
