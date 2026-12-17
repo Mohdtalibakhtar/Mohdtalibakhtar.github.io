@@ -221,7 +221,7 @@ export default function Projects() {
                 {p.image ? (
                   <img
                     src={p.image}
-                    alt={p.title as string}
+                    alt={`Project ${p.num} preview`}
                     loading="lazy"
                     style={{ objectFit: p.imageFit ?? 'cover', objectPosition: p.imageFit === 'contain' ? 'center center' : 'top left' }}
                   />
