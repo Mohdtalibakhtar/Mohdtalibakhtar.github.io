@@ -54,6 +54,16 @@ export default function HeroArt() {
         <line x1="80" y1="170" x2="260" y2="70" strokeDasharray="3 4" opacity="0.4" />
       </g>
 
+      {/* Flowing energy along the spokes, hub -> node */}
+      <g className="ed-art-flow" stroke="#ea5b1e" strokeWidth="1.5" strokeLinecap="round" fill="none">
+        <line x1="260" y1="270" x2="260" y2="70"  style={{ animationDelay: '0s' }} />
+        <line x1="260" y1="270" x2="440" y2="170" style={{ animationDelay: '0.8s' }} />
+        <line x1="260" y1="270" x2="420" y2="380" style={{ animationDelay: '1.6s' }} />
+        <line x1="260" y1="270" x2="260" y2="485" style={{ animationDelay: '2.4s' }} />
+        <line x1="260" y1="270" x2="100" y2="380" style={{ animationDelay: '3.2s' }} />
+        <line x1="260" y1="270" x2="80"  y2="170" style={{ animationDelay: '4s' }} />
+      </g>
+
       {/* Outer nodes */}
       <g>
         <circle cx="260" cy="70" r="14" fill="#f6f1e7" stroke="#0f0d0a" strokeWidth="1.2" />
@@ -62,19 +72,19 @@ export default function HeroArt() {
         <circle cx="260" cy="485" r="14" fill="#f6f1e7" stroke="#0f0d0a" strokeWidth="1.2" />
         <circle cx="100" cy="380" r="14" fill="#f6f1e7" stroke="#0f0d0a" strokeWidth="1.2" />
         <circle cx="80" cy="170" r="14" fill="#f6f1e7" stroke="#0f0d0a" strokeWidth="1.2" />
-        {/* small inner dots */}
-        <circle cx="260" cy="70" r="3" fill="#ea5b1e" />
-        <circle cx="440" cy="170" r="3" fill="#2b5bd0" />
-        <circle cx="420" cy="380" r="3" fill="#3f6b4e" />
-        <circle cx="260" cy="485" r="3" fill="#6b2e8a" />
-        <circle cx="100" cy="380" r="3" fill="#ea5b1e" />
-        <circle cx="80" cy="170" r="3" fill="#2b5bd0" />
+        {/* small inner dots — pulse on staggered beat */}
+        <circle className="ed-art-pulse" cx="260" cy="70"  r="3" fill="#ea5b1e" style={{ animationDelay: '0s' }} />
+        <circle className="ed-art-pulse" cx="440" cy="170" r="3" fill="#2b5bd0" style={{ animationDelay: '0.8s' }} />
+        <circle className="ed-art-pulse" cx="420" cy="380" r="3" fill="#3f6b4e" style={{ animationDelay: '1.6s' }} />
+        <circle className="ed-art-pulse" cx="260" cy="485" r="3" fill="#6b2e8a" style={{ animationDelay: '2.4s' }} />
+        <circle className="ed-art-pulse" cx="100" cy="380" r="3" fill="#ea5b1e" style={{ animationDelay: '3.2s' }} />
+        <circle className="ed-art-pulse" cx="80"  cy="170" r="3" fill="#2b5bd0" style={{ animationDelay: '4s' }} />
       </g>
 
       {/* Central hub */}
       <g filter="url(#soft)">
         <circle cx="260" cy="270" r="54" fill="url(#hubFill)" />
-        <circle cx="260" cy="270" r="54" fill="none" stroke="#ea5b1e" strokeWidth="1.2" opacity="0.6" />
+        <circle className="ed-art-ring" cx="260" cy="270" r="54" fill="none" stroke="#ea5b1e" strokeWidth="1.2" />
       </g>
       <text
         x="260"
