@@ -3,6 +3,9 @@ import Hero from './sections/Hero';
 import NumbersBand from './sections/NumbersBand';
 import SystemsAtlas from './components/SystemsAtlas';
 import MCPFlow from './components/MCPFlow';
+import RAGJourney from './components/RAGJourney';
+import AgentHandoff from './components/AgentHandoff';
+import EvaluationLoop from './components/EvaluationLoop';
 import Projects from './sections/Projects';
 import AgentPlayground from './components/AgentPlayground';
 import TraceConcept from './components/TraceConcept';
@@ -20,6 +23,9 @@ export default function App() {
         <NumbersBand />
         <SystemsAtlas />
         <MCPFlow />
+        <RAGJourney />
+        <AgentHandoff />
+        <EvaluationLoop />
         <Projects />
         <section id="agent-model" className="demo-section">
           <div className="ed-shell demo-grid">
