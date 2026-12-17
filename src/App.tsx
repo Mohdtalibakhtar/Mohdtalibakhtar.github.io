@@ -12,13 +12,15 @@ export default function App() {
   return (
     <>
       <NavBar />
-      <Hero />
-      <NumbersBand />
-      <About />
-      <Experience />
-      <Projects />
-      <StackSection />
-      <Contact />
+      <main id="main-content">
+        <Hero />
+        <NumbersBand />
+        <About />
+        <Experience />
+        <Projects />
+        <StackSection />
+        <Contact />
+      </main>
       <Footer />
     </>
   );
