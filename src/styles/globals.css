@@ -999,3 +999,152 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* ==========================================================================
+   ENGINEERING LAB — case studies, responsive navigation and accessibility
+   ========================================================================== */
+.lab-skip-link {
+  position: fixed;
+  z-index: 1000;
+  top: 12px;
+  left: 12px;
+  padding: 11px 15px;
+  transform: translateY(-160%);
+  background: var(--accent-ed);
+  color: #10170f;
+  font: 600 .72rem var(--font-mono-ed);
+  text-decoration: none;
+  border-radius: 4px;
+}
+.lab-skip-link:focus { transform: translateY(0); }
+:focus-visible {
+  outline: 2px solid var(--accent-ed);
+  outline-offset: 4px;
+}
+.lab-numbers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.lab-case-studies {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 72px;
+}
+.lab-case-study {
+  min-width: 0;
+  padding: clamp(22px, 3.5vw, 44px);
+  border: 1px solid #34443a;
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(163,243,107,.035), transparent 42%),
+    #101914;
+}
+.lab-case-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--rule);
+}
+.lab-case-index, .lab-case-status, .lab-case-label {
+  color: var(--accent-ed);
+  font: 600 .62rem var(--font-mono-ed);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.lab-case-status {
+  color: #a7b6aa;
+  border: 1px solid #3b4a40;
+  padding: 5px 9px;
+  border-radius: 3px;
+}
+.lab-case-title {
+  max-width: 850px;
+  margin: 24px 0 28px;
+  color: var(--ink);
+  font-size: clamp(1.8rem, 3.3vw, 2.8rem);
+  line-height: 1.08;
+  letter-spacing: -.055em;
+  font-weight: 600;
+}
+.lab-case-context-grid, .lab-case-footer {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.lab-case-context-grid p, .lab-case-footer p, .lab-case-step p {
+  margin: 10px 0 0;
+  color: #aab7ad;
+  font: 400 .91rem/1.7 Inter, sans-serif;
+}
+.lab-case-flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin: 30px 0;
+  background: #34443a;
+  border: 1px solid #34443a;
+}
+.lab-case-step {
+  min-width: 0;
+  padding: 18px 16px;
+  background: #121e17;
+}
+.lab-case-step > span {
+  color: var(--accent-ed);
+  font: 600 .62rem var(--font-mono-ed);
+  letter-spacing: .08em;
+}
+.lab-case-step p { font-size: .82rem; }
+.lab-case-footer {
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+}
+.lab-case-footer > div { min-width: 0; }
+.lab-case-footer p { color: #d0d9d1; }
+.lab-projects-subhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.lab-link-muted { color: #7e8c82; border-bottom-style: dashed; }
+.lab-about-copy { display: flex; flex-direction: column; gap: 20px; }
+.ed-proj-media img { display: block; }
+.ed-proj-body { min-width: 0; }
+.ed-proj-title, .ed-proj-desc { overflow-wrap: anywhere; }
+
+@media (max-width: 960px) {
+  .lab-case-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .ed-nav-links {
+    display: flex;
+    max-width: 58vw;
+    overflow-x: auto;
+    gap: 14px;
+    padding: 5px 2px 8px;
+    scrollbar-width: thin;
+    scrollbar-color: #536b5a transparent;
+  }
+  .ed-nav-link { white-space: nowrap; flex: 0 0 auto; }
+  .ed-nav-inner { gap: 12px; }
+  .ed-nav-left { flex: 0 0 auto; }
+  .ed-nav-issue { display: none; }
+}
+@media (max-width: 560px) {
+  .lab-numbers-heading, .lab-projects-subhead { align-items: flex-start; flex-direction: column; }
+  .lab-case-context-grid, .lab-case-footer { grid-template-columns: 1fr; gap: 20px; }
+  .lab-case-flow { grid-template-columns: 1fr; }
+  .lab-case-step { padding: 15px; }
+  .lab-case-study { padding: 20px; }
+  .lab-case-title { margin-block: 20px; }
+  .ed-nav-links { max-width: 62vw; gap: 12px; }
+  .ed-nav-link { font-size: .55rem; }
+}
