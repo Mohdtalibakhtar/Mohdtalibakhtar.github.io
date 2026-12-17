@@ -1,64 +1,31 @@
-import HeroArt from '../components/HeroArt';
+import NeuralField from '../components/NeuralField';
 
 export default function Hero() {
   return (
-    <section id="top" className="ed-hero">
+    <section id="top" className="ed-hero editorial-hero">
       <div className="ed-shell">
-        <div className="ed-dateline">
-          <span>The Portfolio of Mohd Talib Akhtar</span>
-          <span>Dubai · UAE · مُهد طالب أخطر</span>
-          <span>Vol. 01</span>
+        <div className="editorial-masthead">
+          <span>MOHD TALIB AKHTAR</span><span>APPLIED AI / ENGINEERING</span><span>DUBAI · UAE</span>
         </div>
-
-        <div className="ed-hero-grid" style={{ marginTop: 40 }}>
-          <div className="ed-hero-left">
-            <span className="ed-kicker ed-kicker-accent">Senior AI Engineer · Open to work</span>
-
-            <h1 className="ed-display">
-              Building <em>multi-agent</em> AI<br />
-              that survives <span className="ed-mark">production</span>.
-            </h1>
-
-            <p className="ed-lede" style={{ maxWidth: 560 }}>
-              I design and ship agentic systems for the Bahri &amp; Mazroei group in Dubai —
-              FastAPI services, MCP servers, RAG on knowledge graphs, and evals that catch
-              regressions before users do.
-            </p>
-
-            <div className="ed-meta-row">
-              <span className="ed-pill-live"><span className="ed-pill-dot" /> Available for collaborations</span>
-              <span className="ed-chip">Dubai, UAE</span>
-              <span className="ed-chip">4 yrs engineering</span>
-              <span className="ed-chip">2 yrs on LLM systems in prod</span>
-              <span className="ed-chip ed-chip-accent">MSc, City University of London</span>
+        <div className="editorial-hero-grid">
+          <div className="editorial-hero-copy">
+            <span className="ed-kicker">Independent engineering practice · 2026</span>
+            <h1 className="editorial-display">Building the<br/><em>intelligence</em><br/>behind useful AI.</h1>
+            <p className="editorial-lede">I design and build applied AI systems — from agent orchestration and knowledge retrieval to evaluation infrastructure and operational automation.</p>
+            <div className="editorial-hero-links">
+              <a href="#projects" className="editorial-link-primary">Explore selected work <span>↗</span></a>
+              <a href="mailto:mohdtalibakhtar147@gmail.com" className="editorial-link-secondary">Start a conversation</a>
             </div>
-
-            <div className="ed-cta-row">
-              <a href="#projects" className="ed-btn ed-btn-primary">
-                See the work <span aria-hidden>→</span>
-              </a>
-              <a href="mailto:mohdtalibakhtar147@gmail.com" className="ed-btn ed-btn-secondary">
-                Say hello
-              </a>
-              <a
-                href="https://github.com/Mohdtalibakhtar"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ed-btn ed-btn-ghost"
-              >
-                GitHub ↗
-              </a>
-            </div>
+            <div className="editorial-role-line"><span>01 / SENIOR AI ENGINEER</span><span>02 / SYSTEMS THINKER</span><span>03 / BUILDER</span></div>
           </div>
-
-          <div className="ed-hero-right">
-            <HeroArt />
-            <div className="ed-hero-art-footer">
-              <span>Fig. 01 — Agent · MCP · Graph topology</span>
-              <span>Observed in prod</span>
-            </div>
+          <div className="editorial-hero-art">
+            <div className="hero-art-caption"><span>FIG. 01</span><span>NETWORK TOPOLOGY / GENERATIVE FIELD</span></div>
+            <NeuralField />
+            <div className="hero-art-annotation"><span>Nodes represent components</span><span>Edges represent relationships</span></div>
+            <div className="hero-art-stamp">SYSTEMS<br/>IN MOTION<span>TA / 001</span></div>
           </div>
         </div>
+        <div className="editorial-bottomline"><span>From model capability to production behaviour.</span><a href="#systems">Explore the systems ↓</a></div>
       </div>
     </section>
   );

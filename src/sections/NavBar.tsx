@@ -1,19 +1,15 @@
 export default function NavBar() {
   return (
-    <header className="ed-nav">
+    <header className="ed-nav editorial-nav">
       <div className="ed-nav-inner">
-        <div className="ed-nav-left">
-          <a href="#top" className="ed-nav-mast">
-            Talib<em>.</em>
-          </a>
-          <span className="ed-nav-issue">ISSUE N°01 · DEC 2026</span>
-        </div>
-        <nav className="ed-nav-links">
-          <a href="#work" className="ed-nav-link">Work</a>
-          <a href="#about" className="ed-nav-link">About</a>
-          <a href="#projects" className="ed-nav-link">Projects</a>
-          <a href="#stack" className="ed-nav-link">Stack</a>
-          <a href="#contact" className="ed-nav-link">Contact</a>
+        <a href="#top" className="editorial-wordmark" aria-label="Talib, back to top">TA<span>.</span></a>
+        <nav className="editorial-nav-links" aria-label="Main navigation">
+          <a href="#systems">Systems</a>
+          <a href="#projects">Case studies</a>
+          <a href="#agent-model">Agent model</a>
+          <a href="#observability">Observability</a>
+          <a href="#work">Experience</a>
+          <a href="#contact" className="editorial-nav-contact">Contact ↗</a>
         </nav>
       </div>
     </header>
