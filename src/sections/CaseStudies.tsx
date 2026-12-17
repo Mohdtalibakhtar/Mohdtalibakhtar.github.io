@@ -14,23 +14,23 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     id: 'bmtc',
-    number: 'Case 01 / Enterprise AI',
-    title: 'From lighting enquiries to quote-ready workflows.',
+    number: 'Case 01 / Group-wide AI platform',
+    title: 'A 3-day workflow, now 2 hours — across the group.',
     role: 'Senior AI Engineer · Bahri & Mazroei (BMTC) · 2026 — present',
     context:
-      'At Bahri & Mazroei I lead applied AI systems that help business teams move from unstructured client input to faster, more consistent operational decisions. One active workstream automates lighting estimation and quantity takeoff for the Technical Services division.',
+      'At Bahri & Mazroei I lead the group’s applied AI function, building a shared agentic platform that is being rolled out across business divisions (Trading, Technical Services, Special Services) and group functions (Legal, Finance, HR). Rather than one team’s chatbot, the goal is a reusable architecture that compresses specialist, judgement-heavy workflows from days to hours.',
     challenge:
-      'A request can arrive as an email, a spec sheet or a drawing. The system has to interpret the requirement, understand product terminology and variants, use drawing legends where relevant, and map the result to the right catalogue items. Classification is the critical failure point — a broad label like "recessed light" is rarely a precise enough product match.',
+      'Each division brings different document formats, product catalogues, terminology and approval processes — drawings and spec sheets in Technical Services, contracts and policies in Legal, invoices and ledgers in Finance. A single workflow is interesting; a platform that handles all of them, without being rebuilt each time, is the real engineering problem. Ambiguous classification, human review and auditability are non-negotiable.',
     approach: [
-      ['01 / Understand', 'Extract requirements and relevant entities from client communications and technical documents.'],
-      ['02 / Ground', 'Use the product catalogue, terminology and drawing legends as the reference context for interpretation.'],
-      ['03 / Resolve', 'Map descriptions to the right product categories and catalogue entries, making ambiguity explicit so humans can resolve it.'],
-      ['04 / Prepare', 'Support quantity takeoff and quotation preparation with outputs the estimator can check and sign off.'],
+      ['01 / Scope', 'Embed with division leads to map the actual bottleneck workflow — not the hypothetical one — and agree on the output format a human will sign off.'],
+      ['02 / Ground', 'Give each division its own domain context (catalogues, templates, drawing legends, policies) while keeping the orchestration, retrieval and evaluation layers shared.'],
+      ['03 / Orchestrate', 'Compose retrieval, extraction, classification and tool-use through an MCP-based agent architecture, with explicit hand-off points so reviewers always see what the model decided and why.'],
+      ['04 / Ship', 'Deploy on Azure with evals and OpenTelemetry tracing wired in from day one, so each new division inherits observability instead of re-earning trust.'],
     ],
     outcome:
-      'A practical automation workflow built around the estimator’s existing process — not a standalone chatbot. The focus is reducing repetitive interpretation while keeping product selection and quotation decisions reviewable.',
-    stack: ['Python', 'FastAPI', 'Azure', 'React', 'MCP', 'RAG', 'Document understanding'],
-    note: 'Work in progress',
+      'The first productised workstream — lighting estimation and quantity takeoff for Technical Services — turned a 3-day estimator task into roughly 2 hours of reviewed work. The same platform is now being extended across Trading, Special Services, Legal, Finance and HR, with new divisions onboarded by swapping domain context rather than rewriting the system.',
+    stack: ['Python', 'FastAPI', 'Azure', 'React', 'MCP', 'RAG', 'Document understanding', 'OpenTelemetry'],
+    note: 'Rolling out across divisions',
   },
   {
     id: 'zavmo',
