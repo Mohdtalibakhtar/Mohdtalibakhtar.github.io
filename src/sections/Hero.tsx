@@ -55,10 +55,6 @@ export default function Hero() {
 
           <div className="ed-hero-right">
             <HeroArt />
-            <div className="ed-hero-art-footer">
-              <span>Fig. 01 — Agent · MCP · Graph topology</span>
-              <span>Observed in prod</span>
-            </div>
           </div>
         </div>
       </div>
