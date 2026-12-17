@@ -1,12 +1,11 @@
-const facts: Array<[string, string, boolean?]> = [
-  ['Role', 'Senior AI Engineer', true],
-  ['Employer', 'Bahri & Mazroei (BMTC) · Group AI', true],
-  ['Prior', 'Zavmo — Founding Engineer, Multi Agent Backend'],
-  ['Focus', 'Agents · MCP · RAG on graphs · Evals'],
+const facts: Array<[string, string]> = [
+  ['Current role', 'Senior AI Engineer · BMTC'],
+  ['Previous', 'Founding Applied AI Engineer · Zavmo'],
+  ['Engineering', 'Agent orchestration · MCP · RAG · Evaluation'],
   ['Education', 'MSc Data Science, Merit · City, University of London'],
-  ['Honours', 'Global STEM Leadership Scholarship'],
-  ['Publications', 'Taylor & Francis / CRC Press, 2023'],
-  ['Languages', 'English · Hindi · Urdu · Arabic (beginner)'],
+  ['Scholarship', 'Global STEM Leadership Scholarship'],
+  ['Publication', 'Taylor & Francis / CRC Press · 2023'],
+  ['Base', 'Dubai, UAE'],
 ];
 
 export default function About() {
@@ -19,11 +18,9 @@ export default function About() {
             <div className="ed-chapter-no">I<sup>.</sup></div>
           </div>
           <div className="ed-section-head-right">
-            <h2 className="ed-h2">
-              The gap between demos and production is <em>where I live</em>.
-            </h2>
+            <h2 className="ed-h2">The gap between demos and production is <em>where I work</em>.</h2>
             <p className="ed-lede" style={{ maxWidth: 680 }}>
-              A short, honest introduction — written in the same tone I use in standups.
+              Applied AI engineering, with an emphasis on dependable systems, measurable behaviour and real operational value.
             </p>
           </div>
         </div>
@@ -31,42 +28,40 @@ export default function About() {
         <div className="ed-about-grid">
           <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
             <blockquote className="ed-pullquote">
-              <em>“The best technology is invisible.<br />It just works.”</em>
+              <em>“The hard part is not making an agent respond. It is making the whole system dependable.”</em>
             </blockquote>
-
-            <div className="ed-facts">
-              {facts.map(([k, v]) => (
-                <div className="ed-facts-row" key={k}>
-                  <span className="ed-facts-key">{k}</span>
-                  <span className="ed-facts-val">{v}</span>
+            <div className="ed-facts" aria-label="Professional profile">
+              {facts.map(([key, value]) => (
+                <div className="ed-facts-row" key={key}>
+                  <span className="ed-facts-key">{key}</span>
+                  <span className="ed-facts-val">{value}</span>
                 </div>
               ))}
             </div>
           </div>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+          <div className="lab-about-copy">
             <p className="ed-body ed-dropcap">
-              I am a <strong>senior AI engineer</strong> with four years of experience, the last
-              two shipping LLM applications and multi agent systems to production. I live in the
-              layer where most AI projects stall: FastAPI services, MCP servers, RAG on knowledge
-              graphs, Pydantic validated workflows, and evaluations that catch regressions before
-              users do.
+              I am an <strong>applied AI engineer</strong> focused on the systems around language models:
+              orchestration, retrieval, service design, evaluation, observability and the interfaces that
+              make AI useful to people doing real work.
             </p>
             <p className="ed-body">
-              I was the <strong>founding engineer</strong> on the multi agent backend at Zavmo,
-              where I built a production system orchestrating AI agents, internal services and
-              external APIs through a custom MCP server. Now I am building agentic tools across
-              the <strong>Bahri &amp; Mazroei</strong> group in Dubai, serving trading, legal,
-              finance and HR teams.
+              At <strong>Bahri &amp; Mazroei</strong>, I build agentic tools for business workflows, including
+              automation that helps estimators interpret lighting requirements, drawings and product
+              information. The work is grounded in operational constraints: ambiguous inputs, catalogue
+              terminology and decisions that need to be checked.
             </p>
             <p className="ed-body">
-              I care about the practical side of this wave — not demos, not hype. The tooling,
-              evals and plumbing that let a non technical team use an agent every day without it
-              quietly breaking on them. That is where the interesting engineering lives.
+              Before that, I was a <strong>founding engineer at Zavmo</strong>, where I built the multi-agent
+              backend for a 4D learning platform. That meant coordinating specialist agents, grounding
+              responses in a knowledge graph, connecting services through MCP and instrumenting workflows
+              so behaviour could be evaluated rather than assumed.
             </p>
-            <p className="ed-body" style={{ borderTop: '1px dashed rgba(15,13,10,0.2)', paddingTop: 16 }}>
-              <em>Outside work:</em> chess, open source, long walks, and currently drafting
-              <strong> Mirror</strong> — a lifelong AI reflection companion (see Projects).
+            <p className="ed-body">
+              My engineering bias is pragmatic: choose the simplest architecture that meets the reliability
+              requirement, make failure visible, and measure whether the system is improving the workflow.
+              I am particularly interested in staff-level applied AI engineering and system architecture.
             </p>
           </div>
         </div>
