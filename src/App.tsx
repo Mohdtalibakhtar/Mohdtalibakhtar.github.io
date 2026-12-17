@@ -2,6 +2,7 @@ import NavBar from './sections/NavBar';
 import Hero from './sections/Hero';
 import NumbersBand from './sections/NumbersBand';
 import SystemsAtlas from './components/SystemsAtlas';
+import MCPFlow from './components/MCPFlow';
 import Projects from './sections/Projects';
 import AgentPlayground from './components/AgentPlayground';
 import TraceConcept from './components/TraceConcept';
@@ -18,6 +19,7 @@ export default function App() {
         <Hero />
         <NumbersBand />
         <SystemsAtlas />
+        <MCPFlow />
         <Projects />
         <section id="agent-model" className="demo-section">
           <div className="ed-shell demo-grid">
